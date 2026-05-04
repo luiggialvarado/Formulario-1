@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Share+Tech&display=swap"
+      rel="stylesheet"
+    />
+    <title>Formulario</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>FORMULARIO PARA NOVATOS</h1>
+    </header>
+    <form action="pagina2.html" method="get">
+      <label for="nombre"> *Nombre: </label>
+      <input
+        type="text"
+        name="nombre"
+        id="nombre"
+        placeholder="Nombre"
+        required
+      />
+      <br />
+      <br />
+      <label for="pri-apellido">*Primer Apellido:</label>
+      <input
+        type="text"
+        name="pri-apellido"
+        id="pri-apellido"
+        placeholder="Primer Apellido"
+        required
+      />
+      <br />
+      <br />
+      <label for="seg-apellido">*Segundo Apellido</label>
+      <input
+        type="text"
+        name="seg-apellido"
+        id="seg-apellido"
+        placeholder="Segundo Apellido"
+        required
+      />
+      <br /><br />
+      <label for="fecha de nacimiento"> *Fecha de Nacimiento:</label>
+      <input type="date" id="date" placeholder="date" required />
+      <br /><br />
+      <label for="num-hijos">Numero de Hijos:</label>
+      <input type="number" name="num-hijos" min="0" max="30" placeholder="5" />
+      <br /><br />
+      <label for="genero">*Genero:</label>
+      <input type="radio" name="genero" value="Masculino" required />
+      Masculino
+      <input type="radio" name="genero" value="Femenino" />
+      Femenino
+      <input type="radio" name="genero" value="Otros" />
+      Otros
+      <br /><br />
+
+      <label for="telefono">Telefóno:</label>
+      <input
+        type="number"
+        name="telefono"
+        id="telefono"
+        placeholder="Ejem: 655443371"
+      />
+      <br /><br />
+      <label for="email">*Email:</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="ejemplo@email.com"
+        required
+      />
+      <br />
+      <br />
+      <label for="comentarios">Comentarios:</label>
+      <textarea
+        name="comentarios"
+        id="comentarios"
+        placeholder="Informacion extra"
+        rows="5"
+        cols="30"
+        maxlength="100"
+      ></textarea>
+      <button class="button-29" role="button" type="submit">Enviar</button>
+      <input class="button-29" role="button" type="reset" value="Borrar Todo" />
+
+      <small>* Obligatorio Rellenar</small>
+    </form>
+  </body>
+</html>
