@@ -18,6 +18,7 @@
       <h1>FORMULARIO PARA NOVATOS</h1>
     </header>
     <form action="pagina2.html" method="get">
+        <div class="form-group">
       <label for="nombre"> *Nombre: </label>
       <input
         type="text"
@@ -26,8 +27,8 @@
         placeholder="Nombre"
         required
       />
-      <br />
-      <br />
+        </div>
+     <div class="form-group">
       <label for="pri-apellido">*Primer Apellido:</label>
       <input
         type="text"
@@ -36,8 +37,8 @@
         placeholder="Primer Apellido"
         required
       />
-      <br />
-      <br />
+     </div>
+      <div class="form-group">
       <label for="seg-apellido">*Segundo Apellido</label>
       <input
         type="text"
@@ -46,21 +47,26 @@
         placeholder="Segundo Apellido"
         required
       />
-      <br /><br />
+      </div>
+      <div class="form-group">
       <label for="fecha de nacimiento"> *Fecha de Nacimiento:</label>
       <input type="date" id="date" placeholder="date" required />
-      <br /><br />
+      </div>
+      <div class="form-group">
       <label for="num-hijos">Numero de Hijos:</label>
       <input type="number" name="num-hijos" min="0" max="30" placeholder="5" />
-      <br /><br />
+      </div>
+      <div class="form-group">
       <label for="genero">*Genero:</label>
-      <input type="radio" name="genero" value="Masculino" required />
-      Masculino
-      <input type="radio" name="genero" value="Femenino" />
-      Femenino
-      <input type="radio" name="genero" value="Otros" />
-      Otros
-      <br /><br />
+      <div class="radio-group">
+      <label class="radio-label"><input type="radio" name="genero" value="Masculino" required />
+      Masculino</label>
+      <label class="radio-label"><input type="radio" name="genero" value="Femenino" />
+      Femenino</label>
+      <label class="radio-label"><input type="radio" name="genero" value="Otros" />
+      Otros</label>
+      </div>
+      </div>
 
       <label for="telefono">Telefóno:</label>
       <input
@@ -69,7 +75,7 @@
         id="telefono"
         placeholder="Ejem: 655443371"
       />
-      <br /><br />
+     <br/><br/>
       <label for="email">*Email:</label>
       <input
         type="email"
@@ -89,8 +95,10 @@
         cols="30"
         maxlength="100"
       ></textarea>
+       <div class="form-actions">
       <button class="button-29" role="button" type="submit">Enviar</button>
       <input class="button-29" role="button" type="reset" value="Borrar Todo" />
+      </div>
 
       <small>* Obligatorio Rellenar</small>
     </form>
