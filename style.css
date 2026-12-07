@@ -53,6 +53,15 @@ form {
 .form-group {
   margin-bottom: 16px;
 }
+/* Quita el borde y el relleno que el navegador pone al fieldset */
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+legend {
+  padding: 0;
+}
 .form-group > label {
   display: block;
   font-size: clamp(16px, 3vw, 24px);
@@ -83,9 +92,9 @@ form {
 label[for="nombre"],
 label[for="pri-apellido"],
 label[for="seg-apellido"],
-label[for="fecha de nacimiento"],
+label[for="fecha-nacimiento"],
 label[for="num-hijos"],
-label[for="genero"],
+legend,
 label[for="telefono"],
 label[for="email"],
 label[for="comentarios"] {
@@ -95,6 +104,7 @@ label[for="comentarios"] {
 /*AÑADIMOS ESTILO A LOS INPUT*/
 input[type="text"],
 input[type="number"],
+input[type="tel"],
 input[type="date"],
 input[type="email"],
 textarea {
@@ -110,6 +120,7 @@ textarea {
 /*AÑADIMOS EFECTOS A LOS INPUT (:focus= se activa cuando el usuario hace clic en el campo)*/
 input[type="text"]:focus,
 input[type="number"]:focus,
+input[type="tel"]:focus,
 input[type="date"]:focus,
 input[type="email"]:focus,
 textarea:focus {

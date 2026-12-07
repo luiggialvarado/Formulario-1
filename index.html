@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,12 +10,12 @@
       href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Share+Tech&display=swap"
       rel="stylesheet"
     />
-    <title>Formulario</title>
+    <title>Formulario de alta</title>
   </head>
 
   <body>
     <header>
-      <h1>FORMULARIO PARA NOVATOS</h1>
+      <h1>Formulario de alta</h1>
     </header>
     <form action="pagina2.html" method="get">
         <div class="form-group">
@@ -29,35 +29,35 @@
       />
         </div>
      <div class="form-group">
-      <label for="pri-apellido">*Primer Apellido:</label>
+      <label for="pri-apellido">*Primer apellido:</label>
       <input
         type="text"
         name="pri-apellido"
         id="pri-apellido"
-        placeholder="Primer Apellido"
+        placeholder="Primer apellido"
         required
       />
      </div>
       <div class="form-group">
-      <label for="seg-apellido">*Segundo Apellido</label>
+      <label for="seg-apellido">*Segundo apellido:</label>
       <input
         type="text"
         name="seg-apellido"
         id="seg-apellido"
-        placeholder="Segundo Apellido"
+        placeholder="Segundo apellido"
         required
       />
       </div>
       <div class="form-group">
-      <label for="fecha de nacimiento"> *Fecha de Nacimiento:</label>
-      <input type="date" id="date" placeholder="date" required />
+      <label for="fecha-nacimiento">*Fecha de nacimiento:</label>
+      <input type="date" name="fecha-nacimiento" id="fecha-nacimiento" required />
       </div>
       <div class="form-group">
-      <label for="num-hijos">Numero de Hijos:</label>
-      <input type="number" name="num-hijos" min="0" max="30" placeholder="5" />
+      <label for="num-hijos">Número de hijos:</label>
+      <input type="number" name="num-hijos" id="num-hijos" min="0" max="30" placeholder="5" />
       </div>
-      <div class="form-group">
-      <label for="genero">*Genero:</label>
+      <fieldset class="form-group">
+      <legend>*Género:</legend>
       <div class="radio-group">
       <label class="radio-label"><input type="radio" name="genero" value="Masculino" required />
       Masculino</label>
@@ -66,14 +66,14 @@
       <label class="radio-label"><input type="radio" name="genero" value="Otros" />
       Otros</label>
       </div>
-      </div>
+      </fieldset>
 
-      <label for="telefono">Telefóno:</label>
+      <label for="telefono">Teléfono:</label>
       <input
-        type="number"
+        type="tel"
         name="telefono"
         id="telefono"
-        placeholder="Ejem: 655443371"
+        placeholder="Ej.: 655443371" autocomplete="tel"
       />
      <br/><br/>
       <label for="email">*Email:</label>
@@ -90,17 +90,17 @@
       <textarea
         name="comentarios"
         id="comentarios"
-        placeholder="Informacion extra"
+        placeholder="Información extra"
         rows="5"
         cols="30"
         maxlength="100"
       ></textarea>
        <div class="form-actions">
       <button class="button-29" role="button" type="submit">Enviar</button>
-      <input class="button-29" role="button" type="reset" value="Borrar Todo" />
+      <input class="button-29" role="button" type="reset" value="Borrar todo" />
       </div>
 
-      <small>* Obligatorio Rellenar</small>
+      <small>* Campo obligatorio</small>
     </form>
   </body>
 </html>
